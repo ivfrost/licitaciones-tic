@@ -1,0 +1,8 @@
+# entorno
+.venv/
+__pycache__/
+*.pyc
+
+# datos de ejecución: se regeneran con pull.py y pliego.py (375 MB)
+data/
+fichas/
